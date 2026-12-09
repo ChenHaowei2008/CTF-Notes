@@ -83,5 +83,4 @@ This results in the vector LLL finds being in the form:
   
 Each element in the vector (other than the first row) is equals to $2x_i - 1$. (or $-(2x_i - 1)$)  
   
-This shows us that information doesn't have to be embedded in the identity form i introduced earlier. Information about `c` is embedded in the last row of 1s. The goal is for LLL to find the vector where the last element is `c` coeff is -1, making a pa  
-rticularly short vector.
+This shows us that information doesn't have to be embedded in the identity form i introduced earlier. Information about `c` is embedded in the last row of 1s. The goal is for LLL to find the vector where the last element is `c` coeff is -1, making a particularly short vector.
